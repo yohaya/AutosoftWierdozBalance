@@ -1,0 +1,6 @@
+# only these files may ever be committed
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
